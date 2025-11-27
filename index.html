@@ -1,53 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image Map Test</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hover Highlight Map</title>
 
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            background: #111;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+    }
 
-        img {
-            max-width: 100%;
-            height: auto;
-        }
+    .container {
+        position: relative;
+        display: inline-block;
+        width: 100%;
+    }
 
-        area {
-            cursor: pointer; /* shows hand cursor on hover */
-        }
-    </style>
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Glow Effect */
+    .hotspot {
+        position: absolute;
+        pointer-events: auto;
+        opacity: 0;
+        transition: 0.3s ease;
+        filter: drop-shadow(0 0 15px rgba(255,255,0,0.9)) brightness(1.4);
+        cursor: pointer;
+    }
+
+    .hotspot:hover {
+        opacity: 1;
+    }
+
+</style>
 </head>
 <body>
 
-    <!-- IMAGE MAP -->
-    <img src="for videoooooo.jpg" usemap="#image-map" alt="Master Plan">
+<div class="container">
 
-    <map name="image-map">
-        <area 
-            target="_parent" 
-            alt="LIVING ROOM" 
-            title="LIVING ROOM" 
-            href="https://nathallibuildingdesignandrenderingstudio.in/" 
-            coords="1311,1525,532,556" 
-            shape="rect">
+    <!-- YOUR MASTER PLAN IMAGE -->
+    <img src="for videoooooo.jpg" alt="Plan">
 
-        <area 
-            target="_parent" 
-            alt="B" 
-            title="B" 
-            href="https://nathallibuildingdesignandrenderingstudio.in/floorplan.html" 
-            coords="1328,545,2103,849" 
-            shape="rect">
-    </map>
+    <!-- HOTSPOT 1 → Living Room -->
+    <!-- Position this hotspot EXACTLY where needed -->
+    <a href="https://nathallibuildingdesignandrenderingstudio.in/" 
+       class="hotspot" 
+       style="left: 20%; top: 40%; width: 15%; height: 20%;">
+        <svg width="100%" height="100%">
+            <rect width="100%" height="100%" fill="rgba(255,255,0,0.3)"/>
+        </svg>
+    </a>
+
+    <!-- HOTSPOT 2 → B Block -->
+    <a href="https://nathallibuildingdesignandrenderingstudio.in/floorplan.html" 
+       class="hotspot" 
+       style="left: 60%; top: 15%; width: 20%; height: 18%;">
+        <svg width="100%" height="100%">
+            <rect width="100%" height="100%" fill="rgba(255,255,0,0.3)"/>
+        </svg>
+    </a>
+
+</div>
 
 </body>
 </html>
