@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Map Test</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        area {
+            cursor: pointer; /* shows hand cursor on hover */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- IMAGE MAP -->
+    <img src="for videoooooo.jpg" usemap="#image-map" alt="Master Plan">
+
+    <map name="image-map">
+        <area 
+            target="_parent" 
+            alt="LIVING ROOM" 
+            title="LIVING ROOM" 
+            href="https://nathallibuildingdesignandrenderingstudio.in/" 
+            coords="1311,1525,532,556" 
+            shape="rect">
+
+        <area 
+            target="_parent" 
+            alt="B" 
+            title="B" 
+            href="https://nathallibuildingdesignandrenderingstudio.in/floorplan.html" 
+            coords="1328,545,2103,849" 
+            shape="rect">
+    </map>
+
+</body>
+</html>
